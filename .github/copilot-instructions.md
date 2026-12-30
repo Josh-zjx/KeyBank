@@ -2,7 +2,7 @@
 
 Read `AGENTS.md` and `CLAUDE.md` for current repository conventions.
 
-- Use Go 1.27.4 or a newer patched toolchain; the module retains Go 1.24 source compatibility.
+- Use Go 1.27.5 or a newer patched toolchain; the module retains Go 1.24 source compatibility.
 - Build with `go build ./...`; verify with `go test ./... -race -cover` and `go vet ./...`.
 - Run `KEYBANK_STORE=mem go run ./cmd/keybank` (API :14000) and `go run ./cmd/demo` (:14001).
 - Run `npm ci`, `npm run playwright:install`, and `npm run test:e2e` for both browser services.
