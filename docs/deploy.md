@@ -15,8 +15,8 @@ Open http://localhost:14001. API v1 is at http://localhost:14000/api/v1.
 Both published container ports bind to host loopback only. Redis is not published.
 For API-only use, run `docker compose up -d --build api`.
 
-Native development uses Go 1.27.4 or a newer patched toolchain; container and CI
-builds pin Go 1.27.4. The module retains Go 1.24 source compatibility.
+Native development uses Go 1.27.5 or a newer patched toolchain; container and CI
+builds pin Go 1.27.5. The module retains Go 1.24 source compatibility.
 Without Redis, use two terminals:
 
 ```sh

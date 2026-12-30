@@ -1,6 +1,6 @@
 # Technical stack
 
-- Go 1.24 source compatibility; Go 1.27.4 container/CI toolchain. Standard HTTP server, embedded demo assets, html/template, structured logs.
+- Go 1.24 source compatibility; Go 1.27.5 container/CI toolchain. Standard HTTP server, embedded demo assets, html/template, structured logs.
 - Independent `cmd/keybank` and `cmd/demo` processes, with shared startup helpers.
 - X25519 via crypto/ecdh; random 256-bit AES keys via crypto/rand.
 - Salted PBKDF2-HMAC-SHA256 (600,000 iterations), crypto/pbkdf2, constant-time match.

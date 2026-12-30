@@ -2,7 +2,7 @@
 
 Read `AGENTS.md` for conventions and required checks. KeyBank is a Go API
 with a separate browser demo; Go 1.24 source compatibility is retained while
-container and CI builds use the patched Go 1.27.4 toolchain; `README.md` is the current entrypoint guide.
+container and CI builds use the patched Go 1.27.5 toolchain; `README.md` is the current entrypoint guide.
 
 - `cmd/keybank`: independent API on port 14000, Redis by default, mem for tests.
 - `cmd/demo`: demo on port 14001, HTTP client configured by API_BASE_URL.

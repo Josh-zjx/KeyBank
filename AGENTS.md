@@ -2,7 +2,7 @@
 
 ## Project Structure & Module Organization
 
-KeyBank retains Go 1.24 source compatibility and uses Go 1.27.4 for container and CI builds, with independent API (`cmd/keybank`) and demo (`cmd/demo`) executables. `handlers/` implements API v1; `internal/store/` is the single persistence implementation. `internal/demo/` embeds its own `templates/` and `static/` assets. `internal/service/` shares process startup and configuration. `internal/rate/` remains unused legacy code. Tests sit beside Go source; browser tests are in `playwright/`. Do not edit dependencies in `vendor/`.
+KeyBank retains Go 1.24 source compatibility and uses Go 1.27.5 for container and CI builds, with independent API (`cmd/keybank`) and demo (`cmd/demo`) executables. `handlers/` implements API v1; `internal/store/` is the single persistence implementation. `internal/demo/` embeds its own `templates/` and `static/` assets. `internal/service/` shares process startup and configuration. `internal/rate/` remains unused legacy code. Tests sit beside Go source; browser tests are in `playwright/`. Do not edit dependencies in `vendor/`.
 
 ## Build, Test, and Development Commands
 

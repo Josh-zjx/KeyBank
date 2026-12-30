@@ -10,8 +10,8 @@ demo shows how to use it without sending messages or ciphertext to a server.
 
 ## Run locally
 
-Use Go 1.27.4 or a newer patched toolchain. The module retains Go 1.24 source
-compatibility; container and CI builds use Go 1.27.4. Run these in separate terminals:
+Use Go 1.27.5 or a newer patched toolchain. The module retains Go 1.24 source
+compatibility; container and CI builds use Go 1.27.5. Run these in separate terminals:
 
 ```sh
 KEYBANK_STORE=mem go run ./cmd/keybank
